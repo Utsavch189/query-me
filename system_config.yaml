@@ -1,0 +1,15 @@
+replica:
+  max_replica : 5
+
+load_balance:
+  method : ROUND_ROBIN
+
+server:
+  port : 5003
+
+cluster:
+  base_path : "./clusters"
+  primary_db : "primary_db.db"
+
+logs:
+  dir : "./logs"
